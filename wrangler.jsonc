@@ -1,0 +1,9 @@
+{
+  "name": "rubika-bot",
+  "main": "worker.js",
+  "compatibility_date": "2026-01-01",
+  "durable_objects": { "bindings": [{ "name": "BOT", "class_name": "Bot" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Bot"] }],
+  "triggers": { "crons": ["* * * * *"] },
+  "vars": { "OWNER_CHAT_ID": "b0C5JzC0ZUz03ff0b4cea6f37a9806c7" }
+}
